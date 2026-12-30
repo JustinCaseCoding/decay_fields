@@ -50,7 +50,7 @@ Press <kbd>E</kbd> or the <kbd>I</kbd> button top left to open your inventory.
 <summary><b>View Licenses</b></summary>
 <br>
 
-Copyright (©) 2026 JustinCase. All rights reserved. 
+Copyright (©) 2026 JustinCase. All rights reserved.
 
 Strictly Confidential & Proprietary. 
 This software and all associated files are the sole intellectual property of the copyright holder. 
@@ -61,10 +61,10 @@ Permission is hereby DENIED to anyone:
 * To create derivative works or fork this repository.
 * To use this software, its source code, or its assets for any commercial purposes.
 
-Any unauthorized copying, modification, distribution, or commercial use of this software constitutes a violation of copyright law and will be prosecuted.
+Any unauthorized copying, modification, distribution, or commercial use of this software constitutes a violation of copyright law and will be prosecuted.](https://github.com/JustinCaseCoding/decay_fields)
 
 <br>
-**Audio & Voices:** The voice lines in the `/assets/audio/` directory were generated with [Stable Audio 3](https://github.com/Stability-AI/stable-audio-3) via [ComfyUI](https://github.com/Comfy-Org/ComfyUI) and [VoiceStudio](https://github.com/debpalash/VoiceStudio).
+Audio & Voices: The voice lines in the `/assets/audio/` directory were generated with open-weight AI models (commercial use allowed) via [ComfyUI](https://github.com/Comfy-Org/ComfyUI).
 
 </details>
 
