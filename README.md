@@ -4,7 +4,7 @@
 <summary><b>View Info</b></summary>
 <br>
 
-Decay Fields is a 2D Pixel Art game which is still in the phase of beginning developing.
+Decay Fields is a **2D Pixel Art** game which is still in the phase of beginning developing.
 
 There's also another repository around called 'DecayPlains' which is just a copy of this (original) repository but I'll let them go as they have licensed it under GNU and also if THIS repository is copyrighted, they can't change it to THEIR copyright without my permission to (maybe i'll do a DMCA takdown if it gets annoying)
 
@@ -50,20 +50,20 @@ Press <kbd>E</kbd> or the <kbd>I</kbd> button top left to open your inventory.
 <summary><b>View Licenses</b></summary>
 <br>
 
-Copyright (©) 2026 JustinCase. All rights reserved.
+Copyright (c) 2026 JustinCaseCoding. All rights reserved.
 
-Strictly Confidential & Proprietary. 
-This software and all associated files are the sole intellectual property of the copyright holder. 
+This software, its source code, and all associated assets are the proprietary intellectual property of the copyright holder.
 
-Permission is hereby GRANTED to anyone: 
-* To run and play this software in its unmodified form.
+PERMISSIONS: Permission is hereby GRANTED to any person obtaining a copy of this software and associated files to:
 
-Permission is hereby DENIED to anyone: 
-* To copy, modify, merge, or distribute this software.
-* To create derivative works or fork this repository.
-* To use this software, its source code, or its assets for any commercial purposes.
+View and inspect the source code on GitHub.
+Download, run, and play the software in its unmodified form for personal, non-commercial use.
+RESTRICTIONS: Permission is hereby DENIED to:
 
-Any unauthorized copying, modification, distribution, or commercial use of this software constitutes a violation of copyright law and will be prosecuted.
+Modify, adapt, merge, translate, or create derivative works based on this software or its assets.
+Distribute, publish, sublicense, or sell copies of the original or modified software (outside of GitHub's standard repository viewing and forking features).
+Use the software, source code, or assets for any commercial purposes.
+DISCLAIMER: THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE USE OF THIS SOFTWARE.
 
 <br>
 
