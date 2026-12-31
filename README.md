@@ -4,9 +4,9 @@
 <summary><b>View Info</b></summary>
 <br>
 
-Decay Fields is a **2D Pixel Art** game which is still in the phase of beginning developing.
+A **2D Pixel Art** title currently in early development.
 
-There's also another repository around called 'DecayPlains' which is just a copy of this (original) repository but I'll let them go as they have licensed it under GNU and also if THIS repository is copyrighted, they can't change it to THEIR copyright without my permission to (maybe i'll do a DMCA takdown if it gets annoying)
+Another repository named 'DecayPlains' mirrors this project under GNU. Because this original repository holds copyright, copies cannot claim ownership without permission (a DMCA takedown remains an option if needed).
 
 </details>
 
@@ -16,9 +16,9 @@ There's also another repository around called 'DecayPlains' which is just a copy
 <summary><b>View Controls</b></summary>
 <br>
 
-Use <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd>  or <kbd>↑</kbd> <kbd>↓</kbd> <kbd>←</kbd> <kbd>→</kbd> to move your character around the world!
+Move around the world using <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> or <kbd>↑</kbd> <kbd>↓</kbd> <kbd>←</kbd> <kbd>→</kbd>.
 
-Press <kbd>E</kbd> or the <kbd>I</kbd> button top left to open your inventory.
+Open your inventory with <kbd>E</kbd> or the top-left <kbd>I</kbd> button.
 
 </details>
 
@@ -29,18 +29,16 @@ Press <kbd>E</kbd> or the <kbd>I</kbd> button top left to open your inventory.
 <br>
 
 ***Graphics:***
-- **Tilesets:** JustinCase-306
-- **Animations:** JustinCase-306
+- **Tilesets & Animations:** JustinCaseCoding
 
 ***Sound:***
-- **Sounddesign:** JustinCase-306
-- *thanks to [StabilityMatrix](https://github.com/LykosAI/StabilityMatrix) and [ComfyUI](https://github.com/Comfy-Org/ComfyUI) for the audio and SFX.*
-- *thanks to [VoiceStudio](https://github.com/debpalash/VoiceStudio) for great TTS models.*
+- **Sound design:** JustinCaseCoding
+- Audio, SFX, and TTS voices generated via [ComfyUI](https://github.com/Comfy-Org/ComfyUI).
 
 ***Coding:***
-- **Code:** JustinCase306
+- **Programming:** JustinCaseCoding
 - **Readme updating (most important work ever):** the greatest Justin that's ever lived <br>
-*Thanks to all the developers of [Godot Engine](https://github.com/godotengine/godot). You can download Godot [here](https://godotengine.org/download/).*
+*Built with [Godot Engine](https://github.com) ([Download](https://godotengine.org)).*
 
 </details>
 
@@ -52,38 +50,39 @@ Press <kbd>E</kbd> or the <kbd>I</kbd> button top left to open your inventory.
 
 Copyright (c) 2026 JustinCaseCoding. All rights reserved.
 
-This software, its source code, and all associated assets are the proprietary intellectual property of the copyright holder.
+All source code, software, and assets remain the proprietary property of the author.
 
-PERMISSIONS: Permission is hereby GRANTED to any person obtaining a copy of this software and associated files to:
+**PERMISSIONS:** Users obtaining these files may:
+- Inspect the code publicly on GitHub.
+- Download and play the unmodified game for personal, non-commercial use.
 
-View and inspect the source code on GitHub.
-Download, run, and play the software in its unmodified form for personal, non-commercial use.
-RESTRICTIONS: Permission is hereby DENIED to:
+**RESTRICTIONS:** Users may not:
+- Alter, adapt, or build derivative works from the code or assets.
+- Redistribute, publish, or sell copies outside standard GitHub viewing and forking.
+- Use any part of the project commercially.
 
-Modify, adapt, merge, translate, or create derivative works based on this software or its assets.
-Distribute, publish, sublicense, or sell copies of the original or modified software (outside of GitHub's standard repository viewing and forking features).
-Use the software, source code, or assets for any commercial purposes.
-DISCLAIMER: THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE USE OF THIS SOFTWARE.
+**DISCLAIMER:** Provided "as is" without warranties; the author assumes no liability for damages arising from use.
 
 <br>
 
-**Audio & Voices**: The voice lines in the `/assets/audio/` directory were generated with open-weight AI models (commercial use allowed) via [ComfyUI](https://github.com/Comfy-Org/ComfyUI).
+**Audio & Voices:** Files inside `/assets/audio/` were created using open-weight models allowing commercial use via [ComfyUI](https://github.com/Comfy-Org/ComfyUI).
 
 </details>
 
 # DEVELOPER INFO
+
 <details>
 <summary><b>View developer info</b></summary>
 <br>
-  
+
 ## Rules
-- every commit involving AI must be marked with an '*' (starting with commit 252)
-- create a new branch before pushing
-- make sure you do not push bugs to github (if you do, it's not that bad)
+- Mark AI-assisted commits with `*`
+- Use a separate branch before pushing
+- Avoid pushing bugs (though minor ones happen)
+
 </details>
 
 <br>
 
 > [!NOTE]
-> 
-> Version: 0.2.0 PRE-ALPHA on 11-22-2026
+> Version: 0.2.0 PRE-ALPHA (11-22-2026)
