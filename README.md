@@ -86,3 +86,4 @@ All source code, software, and assets remain the proprietary property of the aut
 
 > [!NOTE]
 > Version: 0.2.0 PRE-ALPHA (11-22-2026)
+> The initial commit contains a lot of assets, code and godot things, however, no AI was involved in this for now.
